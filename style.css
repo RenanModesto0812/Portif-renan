@@ -1,0 +1,254 @@
+/* ESILO GERAL*/
+*{
+  margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'poppins', sans-serif;
+text-decoration: none;
+scroll-behavior: smooth;
+}
+body{
+  background-color: black;
+}
+.interface{
+  max-width: 1280px;
+  margin: 0 auto;
+}
+.flex{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.titulo h2{
+  color: rgb(255, 255, 255);
+  font-size: 28px;
+  line-height: 40px;
+}
+
+/*CABEÇALHO*/
+header{
+  padding: 40px 4%;
+}
+header > .interface{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header a{
+  display: inline-block;
+  color: rgb(82, 82, 82);
+}
+.menu-desktop a:hover{
+  color: white;
+  transition: all 0.8s ease;
+  transform: scale(1.04);
+}
+.redes-sociais a{
+  color: white;
+  font-size: 40px;
+  transition: all 0.8s ease;
+  transform: scale(1.04);
+}
+.redes-sociais a:hover{
+  color: rgba(92, 92, 92, 0.485);
+  transition: all 0.8s ease;
+  transform: scale(1.04);
+}
+header nav li{
+  display: inline-block;
+  padding: 0 40px;
+}
+.btn-contato button{
+  padding: 10px 40px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #000000;
+  background-color: rgb(255, 255, 255);
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  
+}
+/*topo do site*/
+
+.btn-contato button:hover, form .btn-enviar input:hover{
+  transition: all 0.5s ease;
+  transform: scale(1.04);
+}
+section .topo-site{
+  padding: 40px 4%;
+}
+section .topo-site .flex{
+  gap: 90px;
+}
+.topo-site .text-topo h1{
+  color: rgb(255, 255, 255);
+  font-size: 40px;
+  line-height: 40px;
+}
+.topo-site .text-topo h3{
+  color: rgb(255, 255, 255);
+  line-height: 40px;
+}
+.topo-site .text-topo p{
+  color: white;
+  margin: 40px 0;
+}
+.topo-site .img-topo img{
+position: relative;
+animation: flutuação 0.90s ease-in-out infinite alternate;
+}
+@keyframes flutuação{
+  0%{
+    top: 0;
+  }
+  100%{
+    top: 30px;
+  }
+}
+.habilidades .boxes {
+  width: 45%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  padding: 30px 10px;
+  box-shadow: 0 5px 10px #000000;
+  cursor: default;
+}
+.habilidades .box{
+  flex: 1 1 200px;
+ max-width: 250px;
+  margin: 20px 0;
+}
+.habilidades .boxes .topicos{
+  font-size: 20px;
+  color: #ffffff;
+}
+.habilidades .boxes .per{
+font-size: 50px;
+color: #404040;
+}
+.habilidades .boxes .per:hover{
+font-size: 60px;
+color: #ffffff;
+transition: all 0.9s ease;
+cursor: default;
+}
+section.portifolio{
+  padding: 80px 4%;
+  box-shadow: 0 0 40px 10px #ffffff;
+
+}
+section.portifolio .flex{
+  flex-direction: row;
+  justify-content: space-around;
+  margin-top: 80px;
+}
+.img-port{
+  width: 360px;
+  height: 460px;
+  background-size: cover;
+  background-position: 100% 0%;
+  cursor: pointer;
+  border-radius: 30px;
+  position: relative;
+  transition: all 10s;
+}
+.img-port:hover{
+  background-position: 100% 100%;
+}
+.overlay{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.648);
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 600;
+  color: white;
+  opacity: 0;
+  transition: all 0.6s ease;
+}
+.overlay:hover{
+  opacity: 1;
+}
+
+section.formulario{
+  padding: 80px 4%;
+}
+form{
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
+form input, form textarea{
+  width: 100%;
+  background-color: rgba(104, 104, 104, 0.376);
+  border: none;
+  outline: none;
+  padding: 20px 15px;
+  border-radius: 15px;
+  font-size: 20px;
+  color: #ffffff;
+  font-weight: 500;
+}
+form textarea{
+  resize: none;
+}
+form .btn-enviar{
+  margin-top: 15px;
+}
+form .btn-enviar input{
+  width: 120px;
+  background-color: white;
+  color: black;
+  cursor: pointer;
+  font-weight: 700;
+  transition: all;
+}
+footer{
+  padding: 40px 4%;
+}
+footer .flex{
+  justify-content: space-between;
+}
+.rodapé p{
+  color: white;
+  font-weight: 600;
+  font-size: 20px;
+}
+@media screen and (max-width: 1020px){
+
+.flex{
+  flex-direction: column;
+}
+
+
+  .menu-desktop, .btn-contato{
+    display: none;
+  }
+}
+.direitos{
+color: white;
+ text-align: center;
+}
+footer .direitos span{
+  font-size: 17px;
+  font-weight: 400;
+  color: white;
+}
+footer .direitos span a{
+  font-weight: 500;
+  color: white;
+}
